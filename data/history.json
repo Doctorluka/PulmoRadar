@@ -2243,6 +2243,114 @@
       "is_preprint": true,
       "run_date": "2026-11-26",
       "recorded_at": "2026-11-26T04:28:45.902020+00:00"
+    },
+    {
+      "paper_id": "pmid:43098350",
+      "pmid": "43098350",
+      "doi": "10.1016/j.chest.2026.11.028",
+      "preprint_id": "",
+      "title": "Delayed oxygen saturation recovery after the 6-minute walk test: Prognostic implications for COPD patients.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "recorded_at": "2026-11-30T03:56:14.984874+00:00"
+    },
+    {
+      "paper_id": "pmid:40348760",
+      "pmid": "40348760",
+      "doi": "10.2144/000112729",
+      "preprint_id": "",
+      "title": "Let-7 restrains an epigenetic circuit in AT2 cells to prevent fibrogenic intermediates in pulmonary fibrosis.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "recorded_at": "2026-11-30T03:56:14.984874+00:00"
+    },
+    {
+      "paper_id": "pmid:35170357",
+      "pmid": "35170357",
+      "doi": "10.1126/sciadv.aba1972",
+      "preprint_id": "",
+      "title": "IRE1α drives lung epithelial progenitor dysfunction to establish a niche for pulmonary fibrosis.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "recorded_at": "2026-11-30T03:56:14.984874+00:00"
+    },
+    {
+      "paper_id": "pmid:43050294",
+      "pmid": "43050294",
+      "doi": "10.1096/fj.202602992R",
+      "preprint_id": "",
+      "title": "Novel Molecular Mechanisms of Dioctyl Phthalate-Induced Pulmonary Fibrosis: Insights From Network Toxicology, Single-Cell RNA Sequencing, and In Vitro Studies.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "recorded_at": "2026-11-30T03:56:14.984874+00:00"
+    },
+    {
+      "paper_id": "pmid:43077251",
+      "pmid": "43077251",
+      "doi": "10.1172/jci.insight.201723",
+      "preprint_id": "",
+      "title": "Targeting lactate transporter MCT1 modulates macrophage metabolism in pulmonary fibrosis.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "recorded_at": "2026-11-30T03:56:14.984874+00:00"
+    },
+    {
+      "paper_id": "pmid:32656894",
+      "pmid": "32656894",
+      "doi": "10.1096/fj.202001045RR",
+      "preprint_id": "",
+      "title": "Fibroblast-specific IL11 signaling drives chronic inflammation in murine fibrotic lung disease.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-11-30",
+      "recorded_at": "2026-11-30T03:56:14.984874+00:00"
+    },
+    {
+      "paper_id": "pmid:43100755",
+      "pmid": "43100755",
+      "doi": "10.64898/2026.11.18.767401",
+      "preprint_id": "",
+      "title": "IPF Patient Derived Lung Macrophages are Crucial In Signaling Fibroblast Activation and Disease Pathogenesis.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-11-30",
+      "recorded_at": "2026-11-30T03:56:14.984874+00:00"
+    },
+    {
+      "paper_id": "pmid:43100379",
+      "pmid": "43100379",
+      "doi": "10.64898/2026.11.13.766540",
+      "preprint_id": "",
+      "title": "From CSP7 to CSP5: Development of a soluble, truncated congener for the treatment of obstructive and restrictive lung diseases.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-11-30",
+      "recorded_at": "2026-11-30T03:56:14.984874+00:00"
+    },
+    {
+      "paper_id": "pmid:43060163",
+      "pmid": "43060163",
+      "doi": "10.64898/2026.11.10.765643",
+      "preprint_id": "",
+      "title": "Versatile and Cross-Species Alveolar Type II Cell Isolation Using Humanized Monoclonal Antibody Upifitamab.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-11-30",
+      "recorded_at": "2026-11-30T03:56:14.984874+00:00"
     }
   ]
 }

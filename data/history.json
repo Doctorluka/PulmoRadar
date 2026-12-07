@@ -2447,6 +2447,114 @@
       "is_preprint": true,
       "run_date": "2026-12-03",
       "recorded_at": "2026-12-03T21:54:28.282477+00:00"
+    },
+    {
+      "paper_id": "pmid:43139271",
+      "pmid": "43139271",
+      "doi": "10.1016/j.chest.2026.11.032",
+      "preprint_id": "",
+      "title": "Integrating polygenic risk scores, quantitative CT metrics, and clinical risk factors for machine learning-based detection of chronic obstructive pulmonary disease.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-07",
+      "recorded_at": "2026-12-07T03:57:59.812571+00:00"
+    },
+    {
+      "paper_id": "pmid:42530358",
+      "pmid": "42530358",
+      "doi": "10.1093/ajrcmb/aanag157",
+      "preprint_id": "",
+      "title": "AP-1 mediated chromatin changes govern alveolar type 2 cell transition in lung injury-repair.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-07",
+      "recorded_at": "2026-12-07T03:57:59.812571+00:00"
+    },
+    {
+      "paper_id": "pmid:38579712",
+      "pmid": "38579712",
+      "doi": "10.1016/j.cell.2024.03.010",
+      "preprint_id": "",
+      "title": "Tracing the origin of alveolar stem cells in lung repair and regeneration.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-07",
+      "recorded_at": "2026-12-07T03:57:59.812571+00:00"
+    },
+    {
+      "paper_id": "pmid:43130003",
+      "pmid": "43130003",
+      "doi": "10.1038/s41598-020-70912-3",
+      "preprint_id": "",
+      "title": "A targeted bispecific TGFBR2 antagonist antibody demonstrates cell selectivity and enhanced potency on human fibroblasts.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-07",
+      "recorded_at": "2026-12-07T03:57:59.812571+00:00"
+    },
+    {
+      "paper_id": "pmid:42631393",
+      "pmid": "42631393",
+      "doi": "10.1152/ajplung.00168.2025",
+      "preprint_id": "",
+      "title": "Aberrant expression of the PREX2-MAGI2 axis modulates myofibroblast differentiation in pulmonary fibrosis.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-07",
+      "recorded_at": "2026-12-07T03:57:59.812571+00:00"
+    },
+    {
+      "paper_id": "pmid:31278260",
+      "pmid": "31278260",
+      "doi": "10.1371/journal.pone.0161986",
+      "preprint_id": "",
+      "title": "Metformin induces lipogenic differentiation in myofibroblasts to reverse lung fibrosis.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-07",
+      "recorded_at": "2026-12-07T03:57:59.812571+00:00"
+    },
+    {
+      "paper_id": "pmid:43134580",
+      "pmid": "43134580",
+      "doi": "10.64898/2026.11.25.767411",
+      "preprint_id": "",
+      "title": "Neutrophil lectin-like oxidized low-density lipoprotein receptor (LOX-1) limits inflammatory injury during bacterial pneumonia.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-07",
+      "recorded_at": "2026-12-07T03:57:59.812571+00:00"
+    },
+    {
+      "paper_id": "pmid:43100347",
+      "pmid": "43100347",
+      "doi": "10.1101/2025.08.12.669959",
+      "preprint_id": "",
+      "title": "IL-15 superagonist induces robust STAT5 phosphorylation to support the differentiation and survival of tumor-relevant memory precursor effector-like CD8 T cells, enhancing long-term antitumor protection.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-07",
+      "recorded_at": "2026-12-07T03:57:59.812571+00:00"
+    },
+    {
+      "paper_id": "pmid:43059893",
+      "pmid": "43059893",
+      "doi": "10.64898/2026.11.10.765693",
+      "preprint_id": "",
+      "title": "Rab27a modulation reverses hemorrhage-induced neutrophil dysfunction in response to secondary respiratory challenge.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-07",
+      "recorded_at": "2026-12-07T03:57:59.812571+00:00"
     }
   ]
 }

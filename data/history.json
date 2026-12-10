@@ -2555,6 +2555,90 @@
       "is_preprint": true,
       "run_date": "2026-12-07",
       "recorded_at": "2026-12-07T03:57:59.812571+00:00"
+    },
+    {
+      "paper_id": "pmid:43154214",
+      "pmid": "43154214",
+      "doi": "10.1016/j.healun.2026.11.027",
+      "preprint_id": "",
+      "title": "Pulmonary Thromboendoarterectomy with Moderate Hypothermia and Retrograde Cerebral Protection: Hemodynamic Outcomes Comparable to Deep Hypothermic Arrest.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-10",
+      "recorded_at": "2026-12-10T10:57:26.232157+00:00"
+    },
+    {
+      "paper_id": "pmid:43146447",
+      "pmid": "43146447",
+      "doi": "10.1161/HYPERTENSIONAHA.126.27661",
+      "preprint_id": "",
+      "title": "Deficiency of Endothelial DCBLD2 Drives Pulmonary Hypertension.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-10",
+      "recorded_at": "2026-12-10T10:57:26.232157+00:00"
+    },
+    {
+      "paper_id": "pmid:35951428",
+      "pmid": "35951428",
+      "doi": "10.1016/j.echo.2010.05.010",
+      "preprint_id": "",
+      "title": "Chitinase 3 like 1 contributes to the development of pulmonary vascular remodeling in pulmonary hypertension.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-10",
+      "recorded_at": "2026-12-10T10:57:26.232157+00:00"
+    },
+    {
+      "paper_id": "pmid:43086291",
+      "pmid": "43086291",
+      "doi": "10.1128/AAC.45.12.3403-3408.2001",
+      "preprint_id": "",
+      "title": "Protective effect of seasonal vaccines against human-derived bovine H5N1 influenza virus.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-10",
+      "recorded_at": "2026-12-10T10:57:26.232157+00:00"
+    },
+    {
+      "paper_id": "pmid:38060312",
+      "pmid": "38060312",
+      "doi": "10.1371/journal.pone.0160127",
+      "preprint_id": "",
+      "title": "Lung microvascular occlusion by platelet-rich neutrophil-platelet aggregates promotes cigarette smoke-induced severe flu.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-10",
+      "recorded_at": "2026-12-10T10:57:26.232157+00:00"
+    },
+    {
+      "paper_id": "pmid:27967234",
+      "pmid": "27967234",
+      "doi": "10.1165/rcmb.2016-0150OC",
+      "preprint_id": "",
+      "title": "Alternative Progenitor Lineages Regenerate the Adult Lung Depleted of Alveolar Epithelial Type 2 Cells.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-10",
+      "recorded_at": "2026-12-10T10:57:26.232157+00:00"
+    },
+    {
+      "paper_id": "pmid:43134408",
+      "pmid": "43134408",
+      "doi": "10.64898/2026.11.19.767682",
+      "preprint_id": "",
+      "title": "Lung tissue organization shapes influenza spread and immune control.",
+      "topic": "thursday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-10",
+      "recorded_at": "2026-12-10T10:57:26.232157+00:00"
     }
   ]
 }

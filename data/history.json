@@ -2639,6 +2639,114 @@
       "is_preprint": true,
       "run_date": "2026-12-10",
       "recorded_at": "2026-12-10T10:57:26.232157+00:00"
+    },
+    {
+      "paper_id": "pmid:43165423",
+      "pmid": "43165423",
+      "doi": "10.1016/j.celrep.2026.118392",
+      "preprint_id": "",
+      "title": "Interleukin-1-dependent control of Mycobacterium tuberculosis restrains pathological granulopoiesis and neutrophil-driven immunopathology.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-14",
+      "recorded_at": "2026-12-14T10:25:54.232056+00:00"
+    },
+    {
+      "paper_id": "pmid:41519994",
+      "pmid": "41519994",
+      "doi": "10.1513/pats.200601-003TK",
+      "preprint_id": "",
+      "title": "Transcriptomic signature-guided depletion of intermediate alveolar epithelial cells ameliorates pulmonary fibrosis in mice.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-14",
+      "recorded_at": "2026-12-14T10:25:54.232056+00:00"
+    },
+    {
+      "paper_id": "pmid:36870331",
+      "pmid": "36870331",
+      "doi": "10.1093/bioinformatics/bts635",
+      "preprint_id": "",
+      "title": "Biophysical forces mediated by respiration maintain lung alveolar epithelial cell fate.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-14",
+      "recorded_at": "2026-12-14T10:25:54.232056+00:00"
+    },
+    {
+      "paper_id": "pmid:43108709",
+      "pmid": "43108709",
+      "doi": "10.1093/ajrcmb/aanag228",
+      "preprint_id": "",
+      "title": "Caspase-1 signaling promotes pulmonary profibrotic remodeling in acute respiratory distress syndrome.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-14",
+      "recorded_at": "2026-12-14T10:25:54.232056+00:00"
+    },
+    {
+      "paper_id": "pmid:43015474",
+      "pmid": "43015474",
+      "doi": "10.1101/pdb.prot083733",
+      "preprint_id": "",
+      "title": "NRF2 is a mechanosensitive checkpoint for NLRP3 inflammasome activation.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-14",
+      "recorded_at": "2026-12-14T10:25:54.232056+00:00"
+    },
+    {
+      "paper_id": "pmid:43116201",
+      "pmid": "43116201",
+      "doi": "10.1038/s41587-021-01206-w",
+      "preprint_id": "",
+      "title": "CXCL12-CXCR4 signaling characterizes a targetable fibroblast-lymphocyte niche in pulmonary fibrosis.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-14",
+      "recorded_at": "2026-12-14T10:25:54.232056+00:00"
+    },
+    {
+      "paper_id": "pmid:42922499",
+      "pmid": "42922499",
+      "doi": "10.64898/2026.09.01.748693",
+      "preprint_id": "",
+      "title": "Systemic hypoxia drives glycogen-fueled progression of lung adenocarcinoma.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-14",
+      "recorded_at": "2026-12-14T10:25:54.232056+00:00"
+    },
+    {
+      "paper_id": "pmid:43134190",
+      "pmid": "43134190",
+      "doi": "10.64898/2026.11.18.767106",
+      "preprint_id": "",
+      "title": "NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-14",
+      "recorded_at": "2026-12-14T10:25:54.232056+00:00"
+    },
+    {
+      "paper_id": "pmid:43060295",
+      "pmid": "43060295",
+      "doi": "10.64898/2026.11.10.765653",
+      "preprint_id": "",
+      "title": "Inferring single-cell gene expression profiles from multicellular spatial transcriptomics data with st2sc.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-14",
+      "recorded_at": "2026-12-14T10:25:54.232056+00:00"
     }
   ]
 }

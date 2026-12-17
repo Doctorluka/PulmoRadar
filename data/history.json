@@ -2747,6 +2747,78 @@
       "is_preprint": true,
       "run_date": "2026-12-14",
       "recorded_at": "2026-12-14T10:25:54.232056+00:00"
+    },
+    {
+      "paper_id": "pmid:43123478",
+      "pmid": "43123478",
+      "doi": "10.1096/fj.202602783RRR",
+      "preprint_id": "",
+      "title": "Differential Pharmacological Effects of Estetrol, PaPE-1, and Estradiol in Experimental Pulmonary Arterial Hypertension.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-17",
+      "recorded_at": "2026-12-17T02:51:55.422853+00:00"
+    },
+    {
+      "paper_id": "pmid:43177756",
+      "pmid": "43177756",
+      "doi": "10.1093/cvr/cvag291",
+      "preprint_id": "",
+      "title": "Macrophage CTCF-CMPK2 signaling drives pulmonary hypertension via oxidized mtDNA-dependent innate activation.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-17",
+      "recorded_at": "2026-12-17T02:51:55.422853+00:00"
+    },
+    {
+      "paper_id": "pmid:29664678",
+      "pmid": "29664678",
+      "doi": "10.1164/rccm.201709-1835OC",
+      "preprint_id": "",
+      "title": "Endothelial and Smooth Muscle Cell Interaction via FoxM1 Signaling Mediates Vascular Remodeling and Pulmonary Hypertension.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-17",
+      "recorded_at": "2026-12-17T02:51:55.422853+00:00"
+    },
+    {
+      "paper_id": "pmid:43192551",
+      "pmid": "43192551",
+      "doi": "10.1016/j.immuni.2026.11.014",
+      "preprint_id": "",
+      "title": "Diabetes-associated gut dysbiosis impairs alveolar macrophage defense against influenza through LPS-TLR4 signaling.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-17",
+      "recorded_at": "2026-12-17T02:51:55.422853+00:00"
+    },
+    {
+      "paper_id": "pmid:42203763",
+      "pmid": "42203763",
+      "doi": "10.1038/nprot.2006.478",
+      "preprint_id": "",
+      "title": "African swine fever virus B66L drives extracellular mitochondrial release to promote systemic inflammation in mice.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-17",
+      "recorded_at": "2026-12-17T02:51:55.422853+00:00"
+    },
+    {
+      "paper_id": "pmid:30617300",
+      "pmid": "30617300",
+      "doi": "10.1038/s41385-018-0115-3",
+      "preprint_id": "",
+      "title": "Excessive neutrophil levels in the lung underlie the age-associated increase in influenza mortality.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-17",
+      "recorded_at": "2026-12-17T02:51:55.422853+00:00"
     }
   ]
 }

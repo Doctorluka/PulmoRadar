@@ -2819,6 +2819,114 @@
       "is_preprint": false,
       "run_date": "2026-12-17",
       "recorded_at": "2026-12-17T02:51:55.422853+00:00"
+    },
+    {
+      "paper_id": "pmid:43212107",
+      "pmid": "43212107",
+      "doi": "10.1136/thorax-2026-225306",
+      "preprint_id": "",
+      "title": "Etiotypes of chronic obstructive pulmonary disease in low- and middle-income countries: a population-based cross-sectional study.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-21",
+      "recorded_at": "2026-12-21T01:43:21.381140+00:00"
+    },
+    {
+      "paper_id": "pmid:38212077",
+      "pmid": "38212077",
+      "doi": "10.1126/scisignal.aao3469",
+      "preprint_id": "",
+      "title": "Sfrp1 inhibits lung fibroblast invasion during transition to injury-induced myofibroblasts.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-21",
+      "recorded_at": "2026-12-21T01:43:21.381140+00:00"
+    },
+    {
+      "paper_id": "pmid:24499815",
+      "pmid": "24499815",
+      "doi": "10.1038/nature12930",
+      "preprint_id": "",
+      "title": "Alveolar progenitor and stem cells in lung development, renewal and cancer.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-21",
+      "recorded_at": "2026-12-21T01:43:21.381140+00:00"
+    },
+    {
+      "paper_id": "pmid:43212759",
+      "pmid": "43212759",
+      "doi": "10.1093/ajrcmb/aanag238",
+      "preprint_id": "",
+      "title": "Above and Beyond the Cancer Field: Implications of Macropinocytosis in Respiratory Disorders.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-21",
+      "recorded_at": "2026-12-21T01:43:21.381140+00:00"
+    },
+    {
+      "paper_id": "pmid:42103706",
+      "pmid": "42103706",
+      "doi": "10.1038/s41592-021-01358-2",
+      "preprint_id": "",
+      "title": "Persistence of alveolar fibroblast-derived ADAMTS4+ cells in a preclinical model of delayed pulmonary fibrosis resolution.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-21",
+      "recorded_at": "2026-12-21T01:43:21.381140+00:00"
+    },
+    {
+      "paper_id": "pmid:21708929",
+      "pmid": "21708929",
+      "doi": "10.1152/ajplung.90283.2008",
+      "preprint_id": "",
+      "title": "Severe lung fibrosis requires an invasive fibroblast phenotype regulated by hyaluronan and CD44.",
+      "topic": "monday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-21",
+      "recorded_at": "2026-12-21T01:43:21.381140+00:00"
+    },
+    {
+      "paper_id": "pmid:42845481",
+      "pmid": "42845481",
+      "doi": "10.64898/2026.08.10.743922",
+      "preprint_id": "",
+      "title": "Aging-associated regulatory B-like cells establish a lung-selective immunosuppressive niche to promote pulmonary metastasis.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-21",
+      "recorded_at": "2026-12-21T01:43:21.381140+00:00"
+    },
+    {
+      "paper_id": "pmid:42856407",
+      "pmid": "42856407",
+      "doi": "10.64898/2026.09.28.754940",
+      "preprint_id": "",
+      "title": "Interferon gamma-induced MX1 and IFITM1 inhibit Varicella-Zoster Virus Replication.",
+      "topic": "monday",
+      "source": "biorxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-21",
+      "recorded_at": "2026-12-21T01:43:21.381140+00:00"
+    },
+    {
+      "paper_id": "pmid:42996094",
+      "pmid": "42996094",
+      "doi": "10.64898/2026.10.15.26365547",
+      "preprint_id": "",
+      "title": "Vascular Proximity Coverage: A Novel CT-Based Marker of Pulmonary Vascular Distance to the Lung Parenchyma.",
+      "topic": "monday",
+      "source": "medrxiv",
+      "is_preprint": true,
+      "run_date": "2026-12-21",
+      "recorded_at": "2026-12-21T01:43:21.381140+00:00"
     }
   ]
 }

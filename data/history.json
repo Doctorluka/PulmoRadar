@@ -2927,6 +2927,78 @@
       "is_preprint": true,
       "run_date": "2026-12-21",
       "recorded_at": "2026-12-21T01:43:21.381140+00:00"
+    },
+    {
+      "paper_id": "pmid:43233277",
+      "pmid": "43233277",
+      "doi": "10.1126/scitranslmed.ady0137",
+      "preprint_id": "",
+      "title": "KCTD12 redox regulation is a determinant and therapeutic target for pulmonary hypertension.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-24",
+      "recorded_at": "2026-12-24T02:59:41.121464+00:00"
+    },
+    {
+      "paper_id": "pmid:43205942",
+      "pmid": "43205942",
+      "doi": "10.1183/13993003.01118-2026",
+      "preprint_id": "",
+      "title": "Basement membrane-derived endostatin is a modifiable driver of proliferative pulmonary arterial remodeling.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-24",
+      "recorded_at": "2026-12-24T02:59:41.121464+00:00"
+    },
+    {
+      "paper_id": "pmid:33021405",
+      "pmid": "33021405",
+      "doi": "10.1164/rccm.202003-0627OC",
+      "preprint_id": "",
+      "title": "Oxidized DNA Precursors Cleanup by NUDT1 Contributes to Vascular Remodeling in Pulmonary Arterial Hypertension.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-24",
+      "recorded_at": "2026-12-24T02:59:41.121464+00:00"
+    },
+    {
+      "paper_id": "pmid:42520679",
+      "pmid": "42520679",
+      "doi": "10.1016/j.intimp.2026.117182",
+      "preprint_id": "",
+      "title": "Integrated single-cell and spatial transcriptomic atlas of multi-etiology acute lung injury reveals etiology-dependent neutrophil fate decisions and a prognostic neutrophil-monocyte/macrophage interaction signature.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-24",
+      "recorded_at": "2026-12-24T02:59:41.121464+00:00"
+    },
+    {
+      "paper_id": "pmid:42616873",
+      "pmid": "42616873",
+      "doi": "10.1126/sciadv.aec3712",
+      "preprint_id": "",
+      "title": "ROS-responsive nanogels enable inhaled CD24 immunotherapy for selective hyperinflammation suppression in severe pneumonia.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-24",
+      "recorded_at": "2026-12-24T02:59:41.121464+00:00"
+    },
+    {
+      "paper_id": "pmid:19617401",
+      "pmid": "19617401",
+      "doi": "10.1165/rcmb.2008-0423OC",
+      "preprint_id": "",
+      "title": "MCP-1 antibody treatment enhances damage and impedes repair of the alveolar epithelium in influenza pneumonitis.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-24",
+      "recorded_at": "2026-12-24T02:59:41.121464+00:00"
     }
   ]
 }

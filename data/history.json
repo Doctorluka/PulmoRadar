@@ -2999,6 +2999,78 @@
       "is_preprint": false,
       "run_date": "2026-12-24",
       "recorded_at": "2026-12-24T02:59:41.121464+00:00"
+    },
+    {
+      "paper_id": "pmid:43240728",
+      "pmid": "43240728",
+      "doi": "10.1016/j.healun.2026.12.011",
+      "preprint_id": "",
+      "title": "Real world experience of inhaled treprostinil for pulmonary hypertension associated with interstitial lung disease.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-31",
+      "recorded_at": "2026-12-31T03:05:51.218931+00:00"
+    },
+    {
+      "paper_id": "pmid:43210917",
+      "pmid": "43210917",
+      "doi": "10.1152/ajplung.90094.2026",
+      "preprint_id": "",
+      "title": "Chronic Hypoxia Promotes Pulmonary Vasoconstriction Through EGFR/NOX2 Coupling to MCU-dependent Mitochondrial ROS Signaling.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-31",
+      "recorded_at": "2026-12-31T03:05:51.218931+00:00"
+    },
+    {
+      "paper_id": "pmid:22832786",
+      "pmid": "22832786",
+      "doi": "10.1161/CIRCULATIONAHA.112.110619",
+      "preprint_id": "",
+      "title": "Impaired natural killer cell phenotype and function in idiopathic and heritable pulmonary arterial hypertension.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-31",
+      "recorded_at": "2026-12-31T03:05:51.218931+00:00"
+    },
+    {
+      "paper_id": "pmid:43227057",
+      "pmid": "43227057",
+      "doi": "10.1073/pnas.2620943123",
+      "preprint_id": "",
+      "title": "Seasonal and vitamin D3-mediated methylome reprogramming of peripheral immune cells and viral responses.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-31",
+      "recorded_at": "2026-12-31T03:05:51.218931+00:00"
+    },
+    {
+      "paper_id": "pmid:39467571",
+      "pmid": "39467571",
+      "doi": "10.1128/JVI.01434-06",
+      "preprint_id": "",
+      "title": "A human isolate of bovine H5N1 is transmissible and lethal in animal models.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-31",
+      "recorded_at": "2026-12-31T03:05:51.218931+00:00"
+    },
+    {
+      "paper_id": "pmid:24661119",
+      "pmid": "24661119",
+      "doi": "10.1165/rcmb.2013-0437OC",
+      "preprint_id": "",
+      "title": "Reserve autophagic capacity in alveolar epithelia provides a replicative niche for influenza A virus.",
+      "topic": "thursday",
+      "source": "pubmed",
+      "is_preprint": false,
+      "run_date": "2026-12-31",
+      "recorded_at": "2026-12-31T03:05:51.218931+00:00"
     }
   ]
 }
